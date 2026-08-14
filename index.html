@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block Drop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-shell">
+      <div class="panel">
+        <h1>Block Drop</h1>
+
+        <div class="stats">
+          <div><span>Score</span><strong id="score">0</strong></div>
+          <div><span>Lines</span><strong id="lines">0</strong></div>
+          <div><span>Level</span><strong id="level">1</strong></div>
+        </div>
+
+        <div class="side-panels">
+          <div class="mini-panel">
+            <h2>Hold</h2>
+            <canvas id="hold-canvas" width="120" height="120"></canvas>
+          </div>
+
+          <div class="mini-panel">
+            <h2>Next</h2>
+            <canvas id="next-canvas" width="120" height="120"></canvas>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="start-btn">Start</button>
+          <button id="pause-btn">Pause</button>
+          <button id="hold-btn">Hold</button>
+        </div>
+      </div>
+
+      <div class="board-wrap">
+        <canvas
+          id="game"
+          width="300"
+          height="600"
+          aria-label="Tetris game area"
+        ></canvas>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
